@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>리버풀 FC 홈페이지</title>
+    <style>
+        /* 1. 기본 설정 및 컨테이너 */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+            margin: 0;
+        }
+
+        /* 2. 헤더 스타일: 패딩을 늘려 높이를 키웁니다. */
+        header {
+            background-color: #c8102e; /* 리버풀 레드 */
+            color: white;
+            padding: 50px 20px; /* 상하 패딩을 40px -> 50px로 증가 */
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        /* 로고 스타일: 높이를 키워 로고를 크게 만듭니다. */
+        .logo {
+            height: 80px; /* 로고 높이를 60px -> 80px로 증가 */
+            width: auto;
+            object-fit: contain;
+            padding: 0 50px;
+        }
+
+        .title-area {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            margin-bottom: 5px;
+            font-size: 38px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            margin: 5px 0 0;
+            font-size: 18px;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        /* 3. 메뉴 컨테이너 및 카드 스타일 */
+        .menu-container {
+            display: flex;
+            justify-content: center;
+            margin: 70px auto;
+            gap: 40px;
+        }
+
+        .menu-card {
+            background-color: white;
+            width: 280px;
+            padding: 40px 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+            transition: transform 0.4s ease-out, box-shadow 0.4s ease-out;
+        }
+
+        .menu-card a {
+            text-decoration: none;
+            color: #c8102e;
+            font-size: 24px;
+            font-weight: bold;
+            display: block;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-5px) scale(1.03);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            cursor: pointer;
+        }
+
+        /* 4. 이미지 섹션 스타일 */
+        .image-section {
+            display: flex;
+            width: 90%;
+            max-width: 1200px;
+            margin: 50px auto;
+            gap: 20px;
+        }
+
+        .half-img {
+            width: 50%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+        }
+        
+        /* 5. 푸터 스타일 */
+        footer {
+            margin-top: 80px;
+            padding: 20px;
+            background-color: #1f1f1f;
+            color: #d4d4d4;
+            font-size: 14px;
+            text-align: center;
+            width: 100%;
+        }
+        
+        .footer-name {
+            color: white;
+            font-weight: bold;
+            margin-top: 5px;
+            display: block;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+    <img src="https://th.bing.com/th/id/OIP.Cm7AVPEUj_MWvUHfeSxybAHaHa?w=171&h=180&c=7&r=0&o=7&cb=ucfimg2&pid=1.7&rm=3&ucfimg=1" class="logo" alt="Liverpool Logo">
+    
+    <div class="title-area">
+    <h1>Liverpool FC </h1>
+        <p class="subtitle">You’ll Never Walk Alone</p>
+    </div>
+
+    <img src="https://th.bing.com/th/id/OIP.kmeIbckas9m3prLsriOfwAHaEK?w=280&h=180&c=7&r=0&o=7&cb=ucfimg2&pid=1.7&rm=3&ucfimg=1" class="logo" alt="Adidas Logo">
+    </header>
+
+    <div class="menu-container">
+        <div class="menu-card">
+            <a href="uniforms.html">유니폼</a>
+        </div>
+
+        <div class="menu-card">
+            <a href="matches.html">경기 일정 & 티켓 예약</a>
+        </div>
+
+        <div class="menu-card">
+            <a href="players.html">선수단 & 스텝</a>
+        </div>
+    </div>
+    
+    <div class="image-section">
+        <img src="https://media.gettyimages.com/id/2212387850/photo/liverpool-england-mohamed-salah-of-liverpool-takes-a-selfie-with-his-team-mates-and-liverpool.jpg?s=612x612&w=0&k=20&c=_qGXx5H0jrqKeoqLMUU4CQJznP2CKJONxRgNlO7n94E=" class="half-img" alt="liverpool players">
+        <img src="https://media.gettyimages.com/id/2216998227/photo/liverpool-england-virgil-van-dijk-of-liverpool-lifts-the-premier-league-trophy-as-liverpool.jpg?s=612x612&w=0&k=20&c=ADuoaRfPMr9f_JZ38K2Htfs23ysSUm_OR-5RwSuLPlw=" class="half-img" alt="image2">
+    </div>
+
+    <footer>
+        <p>© 2025 Liverpool Football Club. All Rights Reserved. You'll Never Walk Alone.</p>
+        <span class="footer-name">20253123 박준효</span>
+    </footer>
+
+</body>
+</html>
